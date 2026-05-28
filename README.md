@@ -1,8 +1,5 @@
 # Tutoria 7 — Árvores em C
 
-## Aluno
-Wesley Wiltuchnig
-
 ## Descrição
 Implementação de Árvores Binárias de Busca (BST) em linguagem C, abordando inserção,
 busca, remoção, contagem de nós, altura e comparação com busca sequencial.
